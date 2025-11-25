@@ -1,0 +1,34 @@
+# -----------------------------
+# Core AI / RAG
+# -----------------------------
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-core==0.3.17
+langchain-openai==0.2.8
+langgraph==0.2.33
+
+# Vector Store
+faiss-cpu>=1.13.0
+
+# -----------------------------
+# Streamlit UI
+# -----------------------------
+streamlit==1.25.0
+
+# -----------------------------
+# Google OAuth + Google APIs
+# -----------------------------
+google-auth==2.27.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.118.0
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+python-dotenv==1.0.1
+
+# -----------------------------
+# HTTP Requests
+# -----------------------------
+requests==2.31.0
